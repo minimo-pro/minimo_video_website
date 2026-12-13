@@ -81,7 +81,7 @@ h2 { margin-bottom: 20px; font-size: clamp(36px, 4.5vw, 58px); font-weight: 500;
 
 .featured { margin: 40px auto 0; text-align: center; }
 .featured .eyebrow { margin-bottom: 12px; }
-.featured-link { display: inline-block; text-decoration: none; }
+.featured-link { display: inline-block; margin-inline: 12px; text-decoration: none; }
 .featured-link strong { font-size: 22px; letter-spacing: -.04em; }
 .featured-link:hover { text-decoration: underline; text-underline-offset: 5px; }
 
